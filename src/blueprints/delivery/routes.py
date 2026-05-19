@@ -9,3 +9,13 @@ delivery_app = Blueprint(
     template_folder="templates",
     static_folder="static",
 )
+
+@delivery_app.route("cadastrar/lid", methods=["POST"])
+def cadastrar_lid():
+    """ Cadastra um novo lead para o processo de entrega.  """
+
+    data = request.get_json()
+    nome = data.get("nome")
+
+
+

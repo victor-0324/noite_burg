@@ -22,7 +22,7 @@ def init_app() -> Flask:
     app.config.from_object(TestingConfig)
 
     # Configuração do banco de dados
-    from .database import Base, DBConnectionHendler
+    from .database import DBConnectionHendler, Base
 
     db_connection = DBConnectionHendler()
     engine = db_connection.get_engine()
