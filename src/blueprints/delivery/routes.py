@@ -16,6 +16,6 @@ def cadastrar_lid():
 
     data = request.get_json()
     nome = data.get("nome")
-
+    return jsonify({"message": f"Lead '{nome}' cadastrado com sucesso!"}), 201
 
 
